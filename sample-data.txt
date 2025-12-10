@@ -1,0 +1,50 @@
+308915|GENLAB:Jupyter|dethurtleschmidt@davidson.edu|RUNNING|16|32G
+309659|BIRDLAB:Jupyter|romullis@davidson.edu|RUNNING|4|16G
+309661|BIO209:Jupyter|camiller1@davidson.edu|CANCELLED by 0|4|4G
+309668|BIO209:Jupyter|alchudzik@davidson.edu|CANCELLED by 0|4|4G
+309672|PUB:Jupyter|hesmith2@davidson.edu|CANCELLED by 0|2|2G
+309703|PSY200:Jupyter|nicope@davidson.edu|CANCELLED by 0|2|2G
+309764|BIO209:Jupyter|dastift@davidson.edu|CANCELLED by 0|4|4G
+309771|DAT153:Jupyter|carobles@davidson.edu|CANCELLED by 0|2|4098M
+309773|PSY300A:Jupyter|syjackson@davidson.edu|CANCELLED by 0|2|4G
+309778|BIO240:Jupyter|rohua@davidson.edu|CANCELLED by 0|2|2G
+309788|PSY300A:Jupyter|momckenna@davidson.edu|CANCELLED by 0|2|4G
+309789|PSY300B:Jupyter|beholmes@davidson.edu|CANCELLED by 0|2|2G
+309790|PUB:Jupyter|laghorayeb@davidson.edu|RUNNING|2|2G
+309791|BIO209:Jupyter|avdamidi@davidson.edu|CANCELLED by 0|4|4G
+309792|PUB:Jupyter|angordon@davidson.edu|CANCELLED by 0|2|2G
+309794|PUB:Jupyter|chhirwa@davidson.edu|CANCELLED by 0|2|2G
+309796|PUB:Jupyter|hehultquist@davidson.edu|CANCELLED by 0|2|2G
+309797|PUB:Jupyter|brroumy@davidson.edu|CANCELLED by 0|2|2G
+309798|PUB:Jupyter|japotter@davidson.edu|CANCELLED by 0|2|2G
+309799|BIO209:Jupyter|gepregyova@davidson.edu|CANCELLED by 0|4|4G
+309800|PSY300B:Jupyter|gamata@davidson.edu|CANCELLED by 0|2|2G
+309801|BIO209:Jupyter|soarencibia@davidson.edu|CANCELLED by 0|4|4G
+309802|CSC110:Jupyter|midang@davidson.edu|CANCELLED by 0|2|2G
+309803|BIO240:Jupyter|aymaadir@davidson.edu|CANCELLED by 0|2|2G
+309804|PSY300A:Jupyter|trholland@davidson.edu|CANCELLED by 0|2|4G
+309805|BIO240:Jupyter|caphipps@davidson.edu|CANCELLED by 0|2|2G
+309806|DAT153:Jupyter|dokim@davidson.edu|CANCELLED by 0|2|4098M
+309807|PSY300B:Jupyter|grlevy@davidson.edu|CANCELLED by 0|2|2G
+309808|DAT153:Jupyter|elmajambere@davidson.edu|CANCELLED by 0|2|4098M
+309809|PUB:Jupyter|mejames@davidson.edu|CANCELLED by 0|2|2G
+309810|CSC110:Jupyter|midang@davidson.edu|CANCELLED by 0|2|2G
+309811|PSY300A:Jupyter|syjackson@davidson.edu|RUNNING|2|4G
+309812|PUB:Jupyter|hehultquist@davidson.edu|RUNNING|2|2G
+309813|PUB:Jupyter|hesmith2@davidson.edu|CANCELLED by 0|2|2G
+309814|BIO240:Jupyter|nmbaran@davidson.edu|RUNNING|2|2G
+309815|PUB:Jupyter|laoehler@davidson.edu|RUNNING|2|2G
+309816|PSY300B:Jupyter|memorgan@davidson.edu|RUNNING|2|2G
+309817|BIO240:Jupyter|chbingham@davidson.edu|RUNNING|2|2G
+309818|PSY300A:Jupyter|jaban@davidson.edu|RUNNING|2|4G
+309819|PSY300A:Jupyter|kadonovan@davidson.edu|RUNNING|2|4G
+309820|PUB:Jupyter|tichartier@davidson.edu|RUNNING|2|2G
+309821|PUB:Jupyter|chratliff1@davidson.edu|RUNNING|2|2G
+309822|BIO209:Jupyter|dastift@davidson.edu|RUNNING|4|4G
+309823|CSC371:Jupyter|laoehler@davidson.edu|RUNNING|4|8G
+309824|PUB:Jupyter|angordon@davidson.edu|RUNNING|2|2G
+309825|BIO240:Jupyter|aymaadir@davidson.edu|RUNNING|2|2G
+309826|DAT153:Jupyter|chsnead@davidson.edu|RUNNING|2|4098M
+309827|BIO240:Jupyter|ammonohan@davidson.edu|RUNNING|2|2G
+309828|PUB:Jupyter|arbiyani@davidson.edu|RUNNING|2|2G
+309829|CSC371:Jupyter|frhowden@davidson.edu|RUNNING|4|8G
